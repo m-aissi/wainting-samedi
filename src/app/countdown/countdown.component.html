@@ -1,0 +1,19 @@
+<div class="countdown-wrapper d-flex flex-column justify-content-center align-items-center mt-5">
+
+  <h1 class="title mb-4 text-center">
+    countdown jusqu'à mwaaaah
+  </h1>
+
+  <div class="time-box mb-4 fs-2 fw-bold">
+    {{ timeLeft }}
+  </div>
+
+  <button class="btn btn-primary btn-lg mb-3" (click)="showRandomMessage()">
+    J'ai hâte !!!!
+  </button>
+
+  <div *ngIf="displayedMessage" class="alert alert-custom mt-3 text-center">
+    {{ displayedMessage }}
+  </div>
+
+</div>
