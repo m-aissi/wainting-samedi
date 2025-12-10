@@ -4,7 +4,7 @@ import { CountdownComponent } from './countdown/countdown';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, CountdownComponent],
+  imports: [CountdownComponent],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
